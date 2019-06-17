@@ -3,6 +3,6 @@
 
 * <a href='https://raw.githubusercontent.com/suxxx211/helloword/master/work_record/2019-06-15_17.56_Saturday' target="view_window">work.record 2019/6/15 17.56 Saturday</a>
 
-* <a herf="https://raw.githubusercontent.com/suxxx211/helloword/master/work_record/2019-06-17_22.29_Monday" target="_blank">work_record 2019/6/17 23.18 Mondy</a>
+* <a href="https://raw.githubusercontent.com/suxxx211/helloword/master/work_record/2019-06-17_22.29_Monday" target="_blank">work_record 2019/6/17 23.18 Mondy</a>
 
-* <a herf="https://raw.githubusercontent.com/suxxx211/helloword/master/work_record/2019-06-18_00.00_Tuesday" target="_blank">work_record 2019/6/18 00.00 Tuesday</a>
+* <a href="https://raw.githubusercontent.com/suxxx211/helloword/master/work_record/2019-06-18_00.00_Tuesday" target="_blank">work_record 2019/6/18 00.00 Tuesday</a>
