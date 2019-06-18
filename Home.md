@@ -5,4 +5,6 @@
 
 * <a href="https://raw.githubusercontent.com/suxxx211/helloword/master/work_record/2019-06-17_22.29_Monday" target="_blank">work_record 2019/6/17 23.18 Mondy</a>
 
-* <a href="https://raw.githubusercontent.com/suxxx211/helloword/master/work_record/2019-06-18_00.00_Tuesday" target="_blank">work_record 2019/6/18 00.00 Tuesday</a>
+* <a href="https://raw.githubusercontent.com/suxxx211/helloword/master/work_record/2019-06-18_22.51_Tuesday" target="_blank">work_record 2019/6/18 22.51 Tuesday</a>
+
+* <a href="https://raw.githubusercontent.com/suxxx211/helloword/master/work_record/2019-06-19_00.00_Wednesday" target="_blank">work_record 2019/6/19 00.00 Wednesday</a>
