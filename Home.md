@@ -17,4 +17,6 @@
 
 * <a href="https://raw.githubusercontent.com/suxxx211/helloworld/master/work_record/2019-06-23_22.08_Sunday">work_record 2019/6/23 22.08 Sunday</a>
 
-* <a href="https://raw.githubusercontent.com/suxxx211/helloworld/master/work_record/2019-06-24_00.00_Monday">work_record 2019/6/24 00.00 Monday</a>
+* <a href="https://raw.githubusercontent.com/suxxx211/helloworld/master/work_record/2019-06-24_23.00_Monday">work_record 2019/6/24 23.00 Monday</a>
+
+* <a href="https://raw.githubusercontent.com/suxxx211/helloworld/master/work_record/2019-06-25_00.00_Tuesday">work_record 2019/6/25 00.00 Tuesday</a>
